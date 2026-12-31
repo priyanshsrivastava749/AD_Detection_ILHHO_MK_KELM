@@ -1,0 +1,94 @@
+ROI_ID,Brain_Region,MRI_Effect_SD,PET_Effect_SD
+R1,medial front-orbital gyrus right,0.0,0.0
+R2,middle frontal gyrus right,0.0,0.0
+R3,lateral ventricle left,0.9,0.0
+R4,insula right,0.0,0.0
+R5,precentral gyrus right,0.0,0.0
+R6,lateral front-orbital gyrus right,0.0,0.0
+R7,cingulate region right,0.0,-0.85
+R8,lateral ventricle right,0.88,0.0
+R9,medial frontal gyrus left,0.0,0.0
+R10,superior frontal gyrus right,0.0,0.0
+R11,globus pallidus right,0.0,0.0
+R12,globus pallidus left,0.0,0.0
+R13,putamen left,0.0,0.0
+R14,inferior frontal gyrus left,0.0,0.0
+R15,putamen right,0.0,0.0
+R16,frontal lobe WM right,0.0,0.0
+R17,parahippocampal gyrus left,-1.05,0.0
+R18,angular gyrus right,0.0,-0.95
+R19,temporal pole right,-0.6,0.0
+R20,subthalamic nucleus right,0.0,0.0
+R21,nucleus accumbens right,0.0,0.0
+R22,uncus right,-0.75,0.0
+R23,cingulate region left,0.0,-0.82
+R24,fornix left,0.0,0.0
+R25,frontal lobe WM left,0.0,0.0
+R26,precuneus right,0.0,-1.1
+R27,subthalamic nucleus left,0.0,0.0
+R28,posterior limb of internal capsule inc. cerebral peduncle left,0.0,0.0
+R29,posterior limb of internal capsule inc. cerebral peduncle right,0.0,0.0
+R30,hippocampal formation right,-1.6,0.0
+R31,inferior occipital gyrus left,0.0,0.0
+R32,superior occipital gyrus right,0.0,0.0
+R33,caudate nucleus left,0.0,0.0
+R34,supramarginal gyrus left,0.0,-0.68
+R35,anterior limb of internal capsule left,0.0,0.0
+R36,occipital lobe WM right,0.0,0.0
+R37,middle frontal gyrus left,0.0,0.0
+R38,superior parietal lobule left,0.0,0.0
+R39,caudate nucleus right,0.0,0.0
+R40,cuneus left,0.0,0.0
+R41,precuneus left,0.0,-1.52
+R42,parietal lobe WM left,0.0,0.0
+R43,temporal lobe WM right,0.0,0.0
+R44,supramarginal gyrus right,0.0,-1.55
+R45,superior temporal gyrus left,0.0,0.0
+R46,uncus left,-0.78,0.0
+R47,middle occipital gyrus right,0.0,0.0
+R48,middle temporal gyrus left,-0.82,0.0
+R49,lingual gyrus left,0.0,-0.75
+R50,superior frontal gyrus left,0.0,0.0
+R51,nucleus accumbens left,0.0,0.0
+R52,occipital lobe WM left,0.0,0.0
+R53,postcentral gyrus left,0.0,0.0
+R54,inferior frontal gyrus right,0.0,0.0
+R55,precentral gyrus left,0.0,0.0
+R56,temporal lobe WM left,0.0,0.0
+R57,medial front-orbital gyrus left,0.0,0.0
+R58,perirhinal cortex right,-0.72,0.0
+R59,superior parietal lobule right,0.0,0.0
+R60,lateral front-orbital gyrus left,0.0,0.0
+R61,perirhinal cortex left,-0.7,0.0
+R62,inferior temporal gyrus left,0.0,-0.56
+R63,temporal pole left,-0.58,0.0
+R64,entorhinal cortex left,-1.2,-1.05
+R65,inferior occipital gyrus right,0.0,0.0
+R66,superior occipital gyrus left,0.0,0.0
+R67,lateral occipitotemporal gyrus right,0.0,0.0
+R68,entorhinal cortex right,-1.1,-1.48
+R69,hippocampal formation left,-1.65,0.0
+R70,thalamus left,0.0,0.0
+R71,parietal lobe WM right,0.0,0.0
+R72,insula left,0.0,0.0
+R73,postcentral gyrus right,0.0,0.0
+R74,lingual gyrus right,0.0,-0.72
+R75,medial frontal gyrus right,0.0,0.0
+R76,amygdala left,-0.95,0.0
+R77,medial occipitotemporal gyrus left,0.0,-0.65
+R78,parahippocampal gyrus right,-1.0,0.0
+R79,anterior limb of internal capsule right,0.0,0.0
+R80,middle temporal gyrus right,-1.35,0.0
+R81,occipital pole right,0.0,0.0
+R82,corpus callosum,0.0,0.0
+R83,amygdala right,-0.9,0.0
+R84,inferior temporal gyrus right,0.0,-0.58
+R85,superior temporal gyrus right,0.0,0.0
+R86,middle occipital gyrus left,0.0,0.0
+R87,angular gyrus left,0.0,-0.92
+R88,medial occipitotemporal gyrus right,0.0,-1.35
+R89,cuneus right,0.0,0.0
+R90,lateral occipitotemporal gyrus left,0.0,0.0
+R91,thalamus right,0.0,0.0
+R92,occipital pole left,0.0,0.0
+R93,fornix right,0.0,0.0

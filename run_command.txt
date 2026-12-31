@@ -1,0 +1,7 @@
+# Live Demo Run Command (Terminal / PowerShell)
+
+# 1. Screen + file (demo_output.txt) dono par live output:
+python -u "D:\IIIT Bh\AD_Detection_ILHHO_MK_KELM\live_demo.py" | Tee-Object -FilePath "D:\IIIT Bh\AD_Detection_ILHHO_MK_KELM\demo_output.txt"
+
+# 2. Sirf screen par live output:
+python -u "D:\IIIT Bh\AD_Detection_ILHHO_MK_KELM\live_demo.py"
